@@ -1,0 +1,29 @@
+# Improved AI Text Detection System Requirements
+# Core ML/NLP Libraries
+torch>=2.0.0
+transformers>=5.3.0
+datasets>=4.6.0
+accelerate>=1.13.0
+scikit-learn>=1.7.0
+numpy>=1.24.0
+pandas>=2.3.0
+
+# Optimization and Hyperparameter Tuning
+optuna>=3.0.0
+optuna-samplers>=0.0.2
+
+# Visualization and Analysis
+plotly>=5.0.0
+matplotlib>=3.10.0
+seaborn>=0.13.0
+tqdm>=4.67.0
+
+# Data Processing
+scipy>=1.16.0
+joblib>=1.5.0
+
+# Optional: For advanced features
+# Uncomment if needed:
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0
+# wandb>=0.15.0  # For experiment tracking
